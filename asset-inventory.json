@@ -1,0 +1,238 @@
+{
+  "source": "https://studioze.lovable.app/",
+  "original_assets": [
+    {
+      "original": "adi.mp4",
+      "local": "assets/adi.mp4",
+      "bytes": 3984315,
+      "sha256": "2d0f1ec25cce2cfebb2cc1410e1e7a558a50f96daad55f780b4f63822522e356"
+    },
+    {
+      "original": "atelier.webp",
+      "local": "assets/atelier.webp",
+      "bytes": 219552,
+      "sha256": "d22891ef7bed1f0f922126fc1a149cefac37e70900fd534c37a56f4df2f878a5"
+    },
+    {
+      "original": "bottle.mp4",
+      "local": "assets/bottle.mp4",
+      "bytes": 3145741,
+      "sha256": "07be3269ef89014eb66f354915d5c8e5055a391f1e0eb6c704032cd4fc679f7e"
+    },
+    {
+      "original": "crochet.png",
+      "local": "assets/crochet.webp",
+      "bytes": 118250,
+      "sha256": "0ec33012af4333143c50ba553992bdf9776cd697b101fbb14027b0ce444ed2a5"
+    },
+    {
+      "original": "cv.pdf",
+      "local": "assets/cv.pdf",
+      "bytes": 44723,
+      "sha256": "b412f7496ed7f464b72a8ea8a3cfc2e0061f9773147e02fb7dfc88900c3eed49"
+    },
+    {
+      "original": "driftwood.webp",
+      "local": "assets/driftwood.webp",
+      "bytes": 151394,
+      "sha256": "d21371760b8c637bae0647a3c78fab228a36a9786ade07d1c9cf2db6d01b3cd2"
+    },
+    {
+      "original": "echowave.webp",
+      "local": "assets/echowave.webp",
+      "bytes": 82570,
+      "sha256": "bdba57767f515589f8f80326d841c9af74975b6ad2f5f0cf25f6718f3998806f"
+    },
+    {
+      "original": "guava.webp",
+      "local": "assets/guava.webp",
+      "bytes": 43600,
+      "sha256": "97bebdf74f6f500d045a781b18c1255c98b36d15d2f6aba172b8e52c21123f13"
+    },
+    {
+      "original": "hero.webp",
+      "local": "assets/hero.webp",
+      "bytes": 76144,
+      "sha256": "4584729aefc61cc29f86d9d2ce9c811bf2bc8c98e7b17e62f69006a5c234724b"
+    },
+    {
+      "original": "logo.webp",
+      "local": "assets/logo.webp",
+      "bytes": 67982,
+      "sha256": "658a4dccf07d8846844a4446700a13edcc4ceaff03f673d969865878b331d02e"
+    },
+    {
+      "original": "moirra.mp4",
+      "local": "assets/moirra.mp4",
+      "bytes": 2725320,
+      "sha256": "d392fc4a682d18f44e280e75049f17010bb54114a3e3628109435498388be7ad"
+    },
+    {
+      "original": "profile.webp",
+      "local": "assets/profile.webp",
+      "bytes": 47288,
+      "sha256": "9861810836c08ca16f622bf3ebaafc2f1c10a5637069a21255e975b12328fe95"
+    },
+    {
+      "original": "punching-bag-poster.webp",
+      "local": "assets/punching-bag-poster.webp",
+      "bytes": 8504,
+      "sha256": "e35011b7042029d3c3fc411d64dc6ce305c8516c55b05e341dad6dce691db263"
+    },
+    {
+      "original": "punching-bag.mp4",
+      "local": "assets/punching-bag.mp4",
+      "bytes": 3700461,
+      "sha256": "c6eb347f876fa0e5e6e198b0558840d1bd7949a4c18423d83475781b7bbca04f"
+    },
+    {
+      "original": "siva.webp",
+      "local": "assets/siva.webp",
+      "bytes": 39226,
+      "sha256": "f8d78bb488a648d9e1f18d3c6721015b4db146dbea41fadf47353226dc51f983"
+    },
+    {
+      "original": "social-preview.png",
+      "local": "assets/social-preview.png",
+      "bytes": 957139,
+      "sha256": "26842e96376ce79f7a0939963e5ff825fc9d8684c698650c6628266a537bd997"
+    },
+    {
+      "original": "ugc.mp4",
+      "local": "assets/ugc.mp4",
+      "bytes": 4667533,
+      "sha256": "d4de63eafaf213aac38792412fe7578dfcf45e677e2531220f7493d93c9b4e06"
+    },
+    {
+      "original": "zivera-serum.webp",
+      "local": "assets/zivera-serum.webp",
+      "bytes": 120464,
+      "sha256": "99d279f33b6f7d88d59d2b120e4939803fcafac14d3ece0cc4e2b2b3e27befee"
+    },
+    {
+      "original": "zivera-store.png",
+      "local": "assets/zivera-store.webp",
+      "bytes": 158598,
+      "sha256": "a056adc248148290ce16e89202f8cc285961d37af935936c7e8351d4dd6c56fe"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Driftwood Outdoor Gear",
+      "category": "Logo & Brand Identity",
+      "asset": "driftwood.webp",
+      "client": "Driftwood Outdoor Gear",
+      "tools": "Adobe Illustrator · Photoshop",
+      "brief": "Create a rugged, memorable logo and brand identity for a growing outdoor equipment company.",
+      "delivery": "Primary logo, supporting marks, a nature-inspired color palette, and a full typography system."
+    },
+    {
+      "name": "SIVA Skincare",
+      "category": "Cosmetic Label & Packaging",
+      "asset": "siva.webp",
+      "client": "SIVA Skincare",
+      "tools": "Adobe Illustrator · Photoshop",
+      "brief": "Design clean, minimalist front and back labels and packaging box for a premium skincare line.",
+      "delivery": "Print-ready front and back label designs for the full product range. 3d mockups. Packaging design"
+    },
+    {
+      "name": "Atelier El Bakkali",
+      "category": "Social Media Ad Creative",
+      "asset": "atelier.webp",
+      "client": "Atelier El Bakkali",
+      "tools": "Canva. Illustrator",
+      "brief": "Create social media ads and posts to promote their wide furniture range",
+      "delivery": "A range of Social ad designs, all consistent with their brand identity and the purpose."
+    },
+    {
+      "name": "EchoWave Earbuds",
+      "category": "Packaging & 3D Mockup",
+      "asset": "echowave.webp",
+      "client": "EchoWave Audio",
+      "tools": "Adobe Illustrator · Blender",
+      "brief": "Design retail-ready packaging for wireless earbuds and visualize it on shelf.",
+      "delivery": "Box packaging design with photorealistic 3D mockup renders."
+    },
+    {
+      "name": "Zivera Glow Serum",
+      "category": "Label Design and Amazon Listing Images",
+      "asset": "zivera-serum.webp",
+      "client": "Zivera Skincare",
+      "tools": "Adobe Illustrator · Photoshop",
+      "brief": "Create a label design and build a 6 images Amazon Listing for a vitamin C glow serum, including the hero image and benefit callouts.",
+      "delivery": "Label design and six Amazon listings images, including the hero image and benefit callouts"
+    },
+    {
+      "name": "SunnySprings Pink Guava",
+      "category": "Beverage Label & 3D Mockup",
+      "asset": "guava.webp",
+      "client": "SunnySprings",
+      "tools": "Adobe Illustrator · Blender",
+      "brief": "Design a tropical nectar label and show the bottle in photorealistic form.",
+      "delivery": "Beverage label design with 3D bottle mockup renders."
+    },
+    {
+      "name": "Zee's Crochet Email Campaign",
+      "category": "Email Marketing Newsletter",
+      "asset": "crochet.webp",
+      "client": "Zee's Crochet",
+      "tools": "",
+      "brief": "Create a promotional email campaign for a handmade crochet bag.",
+      "delivery": "A newsletter featuring product photography, a 20% offer, brand messaging, and a shop call to action."
+    },
+    {
+      "name": "Zivera Glow",
+      "category": "E-Commerce Website Design & Development",
+      "asset": "zivera-store.webp",
+      "client": "Zivera Glow",
+      "tools": "Shopify · Canva",
+      "brief": "Create an attractive and easy-to-use online store for a skincare brand, with a focus on product presentation and a smooth shopping experience.",
+      "delivery": "Designed and built the Shopify store, creating a cohesive brand experience through product displays, promotional banners, brand information, customer reviews and shopping sections. I also designed selected website banners using Canva."
+    },
+    {
+      "name": "Punching Bag Product Ad",
+      "category": "Product Video Ad",
+      "asset": "punching-bag.mp4",
+      "client": "Active Beyond 40",
+      "tools": "Omni Flash · After Effect",
+      "brief": "Produce a short, high-energy product ad using ai that shows the punching bag in action. From script to video ad",
+      "delivery": "A scripted, edited ai product video ad with pacing, sound design, and call-to-action end card."
+    },
+    {
+      "name": "Moirra Pet Care Ad",
+      "category": "Social Media Video Ad",
+      "asset": "moirra.mp4",
+      "client": "Moirra Pet Care",
+      "tools": "Seedance · Cap Cut",
+      "brief": "Create a scroll-stopping social media ad to introduce the brand's pet care products.",
+      "delivery": "A short-form social video ad optimized for feeds, with captions and branded closing frames."
+    },
+    {
+      "name": "Adi's Home",
+      "category": "3D Animation",
+      "asset": "adi.mp4",
+      "client": "Explore With Ze",
+      "tools": "Omni Flash · Capcut",
+      "brief": "Create nature based YouTube videos using ai for children",
+      "delivery": "Ai generated videos about natural attractions in Nigeria. nature simplified for kids."
+    },
+    {
+      "name": "Fruit Infuser Water Bottle Ad",
+      "category": "Product Video Ad",
+      "asset": "bottle.mp4",
+      "client": "Active Beyond 40",
+      "tools": "Omni flash · Premiere Pro",
+      "brief": "Create a vibrant ai product video ad centered on the pink bottle.",
+      "delivery": "An ai generated punchy product ad with motion-driven visuals, product close-ups, and a strong finish."
+    },
+    {
+      "name": "Creator UGC Short",
+      "category": "Social Media Video Ad",
+      "asset": "ugc.mp4",
+      "client": "Our Moringa Skin Lab",
+      "tools": "Cap Cut",
+      "brief": "Cut a teaser from creator footage that hooks viewers in the first seconds.",
+      "delivery": "A fast-paced UGC teaser with bold text overlays and trend-driven editing."
+    }
+  ]
+}
